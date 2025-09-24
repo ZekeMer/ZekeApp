@@ -9,8 +9,19 @@
             <h1>Welcome!</h1>
             <p>The current year is {{ year }}</p>
             <p>The current month is {{ month }}</p>
+
+            {% if month in ["March", "April", "May"] %}
+                <p>It’s Springtime! ἴ</p>
+            {% elif month in ["June", "July", "August"] %}
+                <p>It’s Summer! ☀️</p>
+            {% elif month in ["September", "October", "November"] %}
+                <p>It’s Fall! ἴ</p>
+            {% else %}
+                <p>It’s Winter! ἴἴ</p>
+            {% endif %}
+
         </body>
 
     </head>
-    
+
 </html>
