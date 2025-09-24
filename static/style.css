@@ -1,0 +1,13 @@
+body { 
+    font-family: Arial, sans-serif;
+    background-color: green;
+    text-align: center;
+    padding: 30px
+}
+h1 {
+    color: forestgreen
+}
+p {
+    font: size 1.2em;
+    color: gold
+}
