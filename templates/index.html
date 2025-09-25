@@ -1,11 +1,9 @@
-<!DOCTYPE html>
+{% extends 'base.html' %}
 
-<html>
-    <head>
-        <title>Flask Date App</title>
-        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+{% block title %}Flask Date App{% endblock %}
 
-        <body>
+{% block content %}            
+
             <h1>Welcome!</h1>
             <p>The current year is {{ year }}</p>
             <p>The current month is {{ month }}</p>
@@ -20,8 +18,4 @@
                 <p>It’s Winter! ἴἴ</p>
             {% endif %}
 
-        </body>
-
-    </head>
-
-</html>
+{% endblock %}
