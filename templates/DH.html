@@ -1,0 +1,18 @@
+{# link this page #}
+
+{% extends 'base.html' %}
+
+{% block title %} TTRPG's: Daggerheart {% endblock %}
+
+{% block content %}
+
+    <h2>Daggerheart is a fantasy tabletop role-playing game, or TTRPG, created by Darrington Press & Critical Roll's Matt Mercer!</h2>    
+    <p> To see if you can play, lets roll 2 D12s! You got . . .</p>
+    
+    {% if num >= 12 %}
+        <p> 12 or above! You can play! </p>
+    {% else %}
+        <p> Less than 12! Too bad, Can't play here! </p>
+    {% endif %}
+
+{% endblock %}
